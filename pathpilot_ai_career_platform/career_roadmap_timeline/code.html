@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>PathPilot AI - Career Roadmap</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-container-lowest": "#ffffff",
+                      "inverse-surface": "#2d3133",
+                      "surface-container-high": "#e6e8ea",
+                      "surface": "#f7f9fb",
+                      "surface-variant": "#e0e3e5",
+                      "surface-tint": "#565e74",
+                      "secondary-fixed": "#c4e7ff",
+                      "primary-fixed": "#dae2fd",
+                      "on-error": "#ffffff",
+                      "on-secondary-container": "#004d6a",
+                      "surface-container-low": "#f2f4f6",
+                      "surface-container-highest": "#e0e3e5",
+                      "on-surface-variant": "#45464d",
+                      "on-error-container": "#93000a",
+                      "outline": "#76777d",
+                      "primary-fixed-dim": "#bec6e0",
+                      "error": "#ba1a1a",
+                      "on-tertiary": "#ffffff",
+                      "on-primary": "#ffffff",
+                      "tertiary-fixed-dim": "#c0c1ff",
+                      "surface-dim": "#d8dadc",
+                      "secondary": "#00668a",
+                      "surface-bright": "#f7f9fb",
+                      "on-background": "#191c1e",
+                      "primary-container": "#131b2e",
+                      "on-secondary-fixed": "#001e2c",
+                      "surface-container": "#eceef0",
+                      "on-primary-container": "#7c839b",
+                      "tertiary": "#000000",
+                      "secondary-container": "#40c2fd",
+                      "outline-variant": "#c6c6cd",
+                      "inverse-primary": "#bec6e0",
+                      "on-primary-fixed": "#131b2e",
+                      "on-primary-fixed-variant": "#3f465c",
+                      "tertiary-container": "#07006c",
+                      "error-container": "#ffdad6",
+                      "on-secondary": "#ffffff",
+                      "on-tertiary-fixed": "#07006c",
+                      "on-surface": "#191c1e",
+                      "background": "#f7f9fb",
+                      "tertiary-fixed": "#e1e0ff",
+                      "on-tertiary-fixed-variant": "#2f2ebe",
+                      "inverse-on-surface": "#eff1f3",
+                      "primary": "#000000",
+                      "on-tertiary-container": "#7073ff",
+                      "secondary-fixed-dim": "#7bd0ff",
+                      "on-secondary-fixed-variant": "#004c69"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "xl": "2.5rem",
+                      "lg": "1.5rem",
+                      "container-margin": "1.25rem",
+                      "base": "4px",
+                      "xs": "0.25rem",
+                      "sm": "0.5rem",
+                      "md": "1rem",
+                      "gutter": "1rem"
+              },
+              "fontFamily": {
+                      "display-lg": ["Plus Jakarta Sans"],
+                      "body-md": ["Inter"],
+                      "label-bold": ["Inter"],
+                      "headline-sm": ["Plus Jakarta Sans"],
+                      "headline-md": ["Plus Jakarta Sans"],
+                      "body-sm": ["Inter"],
+                      "display-lg-mobile": ["Plus Jakarta Sans"],
+                      "body-lg": ["Inter"]
+              },
+              "fontSize": {
+                      "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                      "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                      "label-bold": ["12px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                      "headline-sm": ["20px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                      "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "700"}],
+                      "body-sm": ["14px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                      "display-lg-mobile": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                      "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        @keyframes pulse-blue {
+            0%, 100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(64, 194, 253, 0.4); }
+            50% { transform: scale(1.05); box-shadow: 0 0 0 10px rgba(64, 194, 253, 0); }
+        }
+        .pulse-animation { animation: pulse-blue 2s cubic-bezier(0.4, 0, 0.6, 1) infinite; }
+        
+        .ai-gradient-border {
+            position: relative;
+            background: #ffffff;
+            border-radius: 12px;
+            z-index: 1;
+        }
+        .ai-gradient-border::before {
+            content: "";
+            position: absolute;
+            top: -2px; left: -2px; right: -2px; bottom: -2px;
+            background: linear-gradient(45deg, #40c2fd, #7073ff);
+            border-radius: 14px;
+            z-index: -1;
+        }
+
+        .custom-scrollbar::-webkit-scrollbar { width: 4px; }
+        .custom-scrollbar::-webkit-scrollbar-track { background: transparent; }
+        .custom-scrollbar::-webkit-scrollbar-thumb { background: #e0e3e5; border-radius: 10px; }
+
+        .timeline-line {
+            width: 8px;
+            border-radius: 4px;
+            background: #eceef0;
+            position: relative;
+        }
+        .timeline-line-filled {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            border-radius: 4px;
+            background: linear-gradient(to bottom, #10b981, #40c2fd);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body-md text-on-surface selection:bg-secondary-fixed">
+<!-- Top AppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-md dark:bg-on-background/80 shadow-sm shadow-slate-900/5 h-16">
+<nav class="flex items-center justify-between px-container-margin h-full max-w-7xl mx-auto">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary dark:text-primary-fixed" style="font-variation-settings: 'FILL' 1;">navigation</span>
+<h1 class="font-display-lg text-display-lg-mobile tracking-tighter text-primary dark:text-primary-fixed">PathPilot</h1>
+</div>
+<div class="flex items-center gap-md">
+<span class="material-symbols-outlined text-on-surface-variant hover:opacity-80 active:scale-95 transition-all cursor-pointer">menu</span>
+</div>
+</nav>
+</header>
+<main class="pt-24 pb-xl px-container-margin max-w-2xl mx-auto">
+<!-- Hero Section -->
+<section class="mb-xl text-center">
+<h2 class="font-display-lg text-display-lg-mobile mb-sm text-primary">Your Path to Placement</h2>
+<p class="font-body-md text-on-surface-variant max-w-md mx-auto">Track your journey from first principles to professional engineering status with AI-powered checkpoints.</p>
+</section>
+<!-- Vertical Timeline Shell -->
+<div class="relative flex gap-lg">
+<!-- Sidebar Timeline Track -->
+<div class="flex flex-col items-center">
+<div class="timeline-line h-full flex-grow">
+<div class="timeline-line-filled h-[35%]"></div>
+</div>
+</div>
+<!-- Content Area -->
+<div class="flex flex-col gap-xl w-full">
+<!-- 1. Beginner: Foundations (Completed) -->
+<div class="relative">
+<div class="absolute -left-[50px] top-0 flex items-center justify-center w-10 h-10 bg-white rounded-full border-2 border-emerald-500 z-10 shadow-sm">
+<span class="material-symbols-outlined text-emerald-500 text-[20px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<div class="bg-white p-lg rounded-xl border border-outline-variant/30 shadow-[0_4px_12px_rgba(15,23,42,0.04)]">
+<div class="flex justify-between items-start mb-md">
+<div>
+<span class="bg-emerald-100 text-emerald-800 font-label-bold text-label-bold px-sm py-xs rounded uppercase mb-xs inline-block">Completed</span>
+<h3 class="font-headline-sm text-headline-sm">Foundations</h3>
+</div>
+<span class="text-on-surface-variant font-label-bold">LVL 01</span>
+</div>
+<p class="text-body-sm text-on-surface-variant mb-md">Mastered the core programming logic and computer science fundamentals required for the industry.</p>
+<div class="flex flex-wrap gap-xs">
+<span class="bg-surface-container-low text-on-surface-variant font-label-bold text-[10px] px-sm py-1 rounded-full flex items-center gap-1 border border-outline-variant/20">
+<span class="material-symbols-outlined text-[12px]" style="font-variation-settings: 'FILL' 1;">code</span>
+                                LOGIC BASICS
+                            </span>
+<span class="bg-surface-container-low text-on-surface-variant font-label-bold text-[10px] px-sm py-1 rounded-full flex items-center gap-1 border border-outline-variant/20">
+<span class="material-symbols-outlined text-[12px]" style="font-variation-settings: 'FILL' 1;">terminal</span>
+                                CLI TOOLS
+                            </span>
+</div>
+</div>
+</div>
+<!-- 2. Intermediate: Core Skills (In Progress) -->
+<div class="relative">
+<div class="absolute -left-[50px] top-0 flex items-center justify-center w-10 h-10 bg-white rounded-full border-2 border-secondary-container z-10 pulse-animation">
+<span class="material-symbols-outlined text-secondary-container text-[20px]" style="font-variation-settings: 'FILL' 1;">hourglass_top</span>
+</div>
+<div class="ai-gradient-border p-lg shadow-[0_8px_24px_rgba(64,194,253,0.12)]">
+<div class="flex justify-between items-start mb-md">
+<div>
+<span class="bg-secondary-fixed text-on-secondary-fixed-variant font-label-bold text-label-bold px-sm py-xs rounded uppercase mb-xs inline-block">In Progress</span>
+<h3 class="font-headline-sm text-headline-sm">Core Skills</h3>
+</div>
+<span class="text-primary font-label-bold">LVL 02</span>
+</div>
+<!-- Progress Bar Component -->
+<div class="mb-lg">
+<div class="flex justify-between text-[11px] font-bold text-secondary mb-1">
+<span>65% COMPLETE</span>
+<span>NEXT: BUILD PORTFOLIO</span>
+</div>
+<div class="h-2 w-full bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-secondary-container w-[65%] rounded-full"></div>
+</div>
+</div>
+<!-- Checkpoints -->
+<div class="flex flex-col gap-sm">
+<div class="flex items-center gap-md p-sm rounded-lg hover:bg-surface-bright transition-colors group cursor-pointer">
+<span class="material-symbols-outlined text-emerald-500" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="text-body-sm font-bold text-on-surface">Learn React &amp; State Management</span>
+</div>
+<div class="flex items-center gap-md p-sm rounded-lg bg-surface-container-low group cursor-pointer border border-secondary-container/20">
+<span class="material-symbols-outlined text-secondary-container">radio_button_checked</span>
+<span class="text-body-sm font-bold text-on-surface">API Integration &amp; Backend Basics</span>
+</div>
+<div class="flex items-center gap-md p-sm rounded-lg opacity-40 group cursor-pointer">
+<span class="material-symbols-outlined">radio_button_unchecked</span>
+<span class="text-body-sm text-on-surface">Deployment &amp; CI/CD Pipelines</span>
+</div>
+</div>
+</div>
+</div>
+<!-- 3. Advanced: Projects & Portfolio (Locked) -->
+<div class="relative opacity-60 grayscale-[0.5]">
+<div class="absolute -left-[50px] top-0 flex items-center justify-center w-10 h-10 bg-surface-container-low rounded-full border-2 border-outline-variant z-10">
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]">lock</span>
+</div>
+<div class="bg-white p-lg rounded-xl border border-outline-variant/30 shadow-sm">
+<div class="flex justify-between items-start mb-md">
+<div>
+<span class="bg-surface-variant text-on-surface-variant font-label-bold text-label-bold px-sm py-xs rounded uppercase mb-xs inline-block">Locked</span>
+<h3 class="font-headline-sm text-headline-sm">Projects &amp; Portfolio</h3>
+</div>
+<span class="text-on-surface-variant font-label-bold">LVL 03</span>
+</div>
+<p class="text-body-sm text-on-surface-variant">Unlock this phase by completing the Core Skills assessment. Focus on building real-world applications and optimizing performance.</p>
+</div>
+</div>
+<!-- 4. Expert: Internship (Locked) -->
+<div class="relative opacity-40">
+<div class="absolute -left-[50px] top-0 flex items-center justify-center w-10 h-10 bg-surface-container-low rounded-full border-2 border-outline-variant z-10">
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]">lock</span>
+</div>
+<div class="bg-white p-lg rounded-xl border border-outline-variant/30 shadow-sm">
+<h3 class="font-headline-sm text-headline-sm mb-xs">Internship</h3>
+<p class="text-body-sm text-on-surface-variant">Practical industry exposure through vetted partner organizations and mock technical interviews.</p>
+</div>
+</div>
+<!-- 5. Professional: Placement Ready (Goal) -->
+<div class="relative">
+<div class="absolute -left-[50px] top-0 flex items-center justify-center w-10 h-10 bg-primary-container rounded-full z-10 shadow-lg">
+<span class="material-symbols-outlined text-white text-[20px]" style="font-variation-settings: 'FILL' 1;">stars</span>
+</div>
+<div class="bg-primary-container p-lg rounded-xl text-on-primary shadow-xl overflow-hidden relative">
+<div class="absolute top-0 right-0 w-32 h-32 bg-secondary-container/20 blur-3xl -mr-16 -mt-16"></div>
+<h3 class="font-headline-md text-headline-md text-white mb-xs relative z-10">Placement Ready</h3>
+<p class="text-on-primary-container text-body-sm mb-lg relative z-10">Career-ready status with certified skill badges and verified portfolio performance metrics.</p>
+<button class="bg-white text-primary font-label-bold px-lg py-sm rounded-full text-sm hover:bg-surface-variant transition-colors relative z-10 active:scale-95 duration-200">VIEW PLACEMENT PARTNERS</button>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- FAB: AI Assistant -->
+<div class="fixed bottom-lg right-lg z-50">
+<button class="w-14 h-14 rounded-full bg-gradient-to-tr from-primary-container to-secondary-container shadow-[0_8px_32px_rgba(64,194,253,0.3)] flex items-center justify-center text-white active:scale-90 transition-transform duration-200 group">
+<span class="material-symbols-outlined group-hover:rotate-12 transition-transform" style="font-variation-settings: 'FILL' 1;">smart_toy</span>
+</button>
+</div>
+<!-- Footer -->
+<footer class="bg-surface-container-low dark:bg-on-background w-full py-xl border-t border-outline-variant/30">
+<div class="flex flex-col md:flex-row justify-between items-center px-container-margin gap-lg max-w-7xl mx-auto">
+<div class="flex flex-col items-center md:items-start gap-xs">
+<span class="font-headline-sm text-headline-sm text-primary dark:text-primary-fixed">PathPilot AI</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-center md:text-left">© 2024 PathPilot AI. Expertly navigating careers.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-md">
+<a class="text-on-surface-variant hover:text-secondary transition-colors font-body-sm text-body-sm" href="#">About</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors font-body-sm text-body-sm" href="#">Privacy</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors font-body-sm text-body-sm" href="#">Careers</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors font-body-sm text-body-sm" href="#">LinkedIn</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors font-body-sm text-body-sm" href="#">Twitter</a>
+</div>
+</div>
+</footer>
+<script>
+        // Micro-interaction: Update progress bar on scroll or interaction if needed
+        document.addEventListener('DOMContentLoaded', () => {
+            const cards = document.querySelectorAll('.relative > div:last-child');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('opacity-100');
+                        entry.target.classList.remove('translate-y-4');
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            cards.forEach(card => {
+                card.classList.add('transition-all', 'duration-700', 'translate-y-4');
+                observer.observe(card);
+            });
+        });
+    </script>
+</body></html>

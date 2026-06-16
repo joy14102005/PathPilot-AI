@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>PathPilot AI - Your Personalized Career Roadmap</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-lowest": "#ffffff",
+                    "inverse-surface": "#2d3133",
+                    "surface-container-high": "#e6e8ea",
+                    "surface": "#f7f9fb",
+                    "surface-variant": "#e0e3e5",
+                    "surface-tint": "#565e74",
+                    "secondary-fixed": "#c4e7ff",
+                    "primary-fixed": "#dae2fd",
+                    "on-error": "#ffffff",
+                    "on-secondary-container": "#004d6a",
+                    "surface-container-low": "#f2f4f6",
+                    "surface-container-highest": "#e0e3e5",
+                    "on-surface-variant": "#45464d",
+                    "on-error-container": "#93000a",
+                    "outline": "#76777d",
+                    "primary-fixed-dim": "#bec6e0",
+                    "error": "#ba1a1a",
+                    "on-tertiary": "#ffffff",
+                    "on-primary": "#ffffff",
+                    "tertiary-fixed-dim": "#c0c1ff",
+                    "surface-dim": "#d8dadc",
+                    "secondary": "#00668a",
+                    "surface-bright": "#f7f9fb",
+                    "on-background": "#191c1e",
+                    "primary-container": "#131b2e",
+                    "on-secondary-fixed": "#001e2c",
+                    "surface-container": "#eceef0",
+                    "on-primary-container": "#7c839b",
+                    "tertiary": "#000000",
+                    "secondary-container": "#40c2fd",
+                    "outline-variant": "#c6c6cd",
+                    "inverse-primary": "#bec6e0",
+                    "on-primary-fixed": "#131b2e",
+                    "on-primary-fixed-variant": "#3f465c",
+                    "tertiary-container": "#07006c",
+                    "error-container": "#ffdad6",
+                    "on-secondary": "#ffffff",
+                    "on-tertiary-fixed": "#07006c",
+                    "on-surface": "#191c1e",
+                    "background": "#f7f9fb",
+                    "tertiary-fixed": "#e1e0ff",
+                    "on-tertiary-fixed-variant": "#2f2ebe",
+                    "inverse-on-surface": "#eff1f3",
+                    "primary": "#000000",
+                    "on-tertiary-container": "#7073ff",
+                    "secondary-fixed-dim": "#7bd0ff",
+                    "on-secondary-fixed-variant": "#004c69"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "xl": "2.5rem",
+                    "lg": "1.5rem",
+                    "container-margin": "1.25rem",
+                    "base": "4px",
+                    "xs": "0.25rem",
+                    "sm": "0.5rem",
+                    "md": "1rem",
+                    "gutter": "1rem"
+            },
+            "fontFamily": {
+                    "display-lg": ["Plus Jakarta Sans"],
+                    "body-md": ["Inter"],
+                    "label-bold": ["Inter"],
+                    "headline-sm": ["Plus Jakarta Sans"],
+                    "headline-md": ["Plus Jakarta Sans"],
+                    "body-sm": ["Inter"],
+                    "display-lg-mobile": ["Plus Jakarta Sans"],
+                    "body-lg": ["Inter"]
+            },
+            "fontSize": {
+                    "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "label-bold": ["12px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                    "headline-sm": ["20px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "700"}],
+                    "body-sm": ["14px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "display-lg-mobile": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .premium-card {
+            background: #ffffff;
+            border: 1px solid rgba(224, 227, 229, 0.5);
+            box-shadow: 0 4px 6px -1px rgba(15, 23, 42, 0.08);
+            transition: all 0.3s ease;
+        }
+        .premium-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 24px -4px rgba(15, 23, 42, 0.12);
+        }
+        .ai-gradient-border {
+            position: relative;
+            background: #ffffff;
+            border-radius: 12px;
+            z-index: 1;
+        }
+        .ai-gradient-border::before {
+            content: "";
+            position: absolute;
+            inset: -1.5px;
+            background: linear-gradient(135deg, #40c2fd 0%, #131b2e 100%);
+            border-radius: 13.5px;
+            z-index: -1;
+            opacity: 0.3;
+        }
+        .mesh-bg {
+            background-color: #f7f9fb;
+            background-image: radial-gradient(at 0% 0%, rgba(64, 194, 253, 0.05) 0, transparent 50%), 
+                              radial-gradient(at 100% 100%, rgba(19, 27, 46, 0.05) 0, transparent 50%);
+        }
+    </style>
+</head>
+<body class="bg-surface font-body-md text-on-surface antialiased overflow-x-hidden mesh-bg">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-md shadow-sm shadow-slate-900/5 transition-all duration-300">
+<div class="flex items-center justify-between px-container-margin h-16 max-w-7xl mx-auto">
+<div class="flex items-center gap-2">
+<img alt="PathPilot Logo" class="w-8 h-8" src="data:image/png;base64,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"/>
+<span class="font-display-lg text-display-lg-mobile tracking-tighter text-primary">PathPilot</span>
+</div>
+<nav class="hidden md:flex items-center gap-lg">
+<a class="text-primary font-bold font-body-sm text-body-sm hover:opacity-80 transition-opacity" href="#">Product</a>
+<a class="text-on-surface-variant font-body-sm text-body-sm hover:opacity-80 transition-opacity" href="#">Paths</a>
+<a class="text-on-surface-variant font-body-sm text-body-sm hover:opacity-80 transition-opacity" href="#">Community</a>
+<a class="text-on-surface-variant font-body-sm text-body-sm hover:opacity-80 transition-opacity" href="#">Pricing</a>
+</nav>
+<div class="flex items-center gap-md">
+<button class="hidden sm:block text-body-sm font-label-bold text-primary active:scale-95 duration-200">Sign In</button>
+<button class="bg-primary text-on-primary px-lg py-2 rounded-full font-label-bold text-body-sm hover:opacity-90 active:scale-95 duration-200">Get Started</button>
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</header>
+<main class="pt-24 lg:pt-32">
+<!-- Hero Section -->
+<section class="max-w-7xl mx-auto px-container-margin grid grid-cols-1 lg:grid-cols-12 gap-xl items-center mb-24">
+<div class="lg:col-span-7 space-y-lg">
+<div class="inline-flex items-center gap-2 px-md py-1 bg-secondary-fixed rounded-full">
+<span class="material-symbols-outlined text-sm text-on-secondary-fixed">auto_awesome</span>
+<span class="text-body-sm font-label-bold text-on-secondary-fixed uppercase tracking-wider">AI-Powered Career Intelligence</span>
+</div>
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-primary">
+                    Your Personalized AI Career <span class="text-secondary">Roadmap</span> for Success
+                </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+                    Discover the right skills, roadmap, internships, and learning path based on your career goals. Navigate the evolving job market with data-driven confidence.
+                </p>
+<div class="flex flex-col sm:flex-row gap-md pt-md">
+<button class="bg-primary text-on-primary px-xl py-4 rounded-xl font-headline-sm text-headline-sm hover:bg-primary/90 transition-all shadow-lg active:scale-95">Get Started</button>
+<button class="border-2 border-secondary/20 text-secondary px-xl py-4 rounded-xl font-headline-sm text-headline-sm hover:bg-secondary/5 transition-all active:scale-95">Take Skill Assessment</button>
+</div>
+<!-- Trust Indicators -->
+<div class="pt-xl flex flex-col gap-sm">
+<p class="text-body-sm font-label-bold text-outline uppercase tracking-widest">Trusted by 10k+ future-ready students</p>
+<div class="flex flex-wrap gap-lg opacity-50 grayscale hover:grayscale-0 transition-all duration-500">
+<span class="font-headline-sm text-headline-sm">UNIVERSITY X</span>
+<span class="font-headline-sm text-headline-sm">TECHCORP</span>
+<span class="font-headline-sm text-headline-sm">GLOBAL ED</span>
+<span class="font-headline-sm text-headline-sm">FUTURE LABS</span>
+</div>
+</div>
+</div>
+<!-- Hero Illustration -->
+<div class="lg:col-span-5 relative">
+<div class="ai-gradient-border p-xl">
+<img class="rounded-xl w-full h-auto shadow-2xl" data-alt="A futuristic and abstract digital illustration of a career roadmap. Glowing blue lines and nodes create a network across a deep navy background, suggesting data flow and AI connectivity. Soft volumetric light beams rise from a central core, symbolizing growth and professional direction. The aesthetic is clean, minimalist, and conveys high-tech sophistication for a career-focused EdTech platform." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDNPGvGPUzuu-GdPQ767JGxYRZ41fHIjh5X0XklQC-Vrdp6n-XhKDSA8U-UTG5BBrDI4WmEFOJC3Z8d-Qc1Jk1HW9mhJpSy-za3EPcwnOUDWGaKVB5Z1F8gY-Dwqh5-zdR6UPQzK3yEZi00FpQxirJKn7SACT4JrRFW9ZCsqyWyy5HVaLw8TyQfgI031mF4bXDgMc8Dc-z4nNKX62SL5SdLXCFz9eeuHyL9WJ1TlENQPyLuP0QwA0gOFQ9ncqZ6B2YRsoLx8OGezKhZ"/>
+<!-- Floating Stats Cards (Asymmetric layout) -->
+<div class="absolute -top-6 -right-6 md:-right-10 premium-card p-lg rounded-xl flex items-center gap-md animate-bounce-slow">
+<div class="w-12 h-12 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container">
+<span class="material-symbols-outlined">trending_up</span>
+</div>
+<div>
+<p class="text-body-sm text-on-surface-variant font-medium">Success Rate</p>
+<h4 class="font-headline-md text-headline-md text-primary">95%</h4>
+</div>
+</div>
+<div class="absolute -bottom-6 -left-6 md:-left-10 premium-card p-lg rounded-xl flex items-center gap-md">
+<div class="w-12 h-12 rounded-full bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">route</span>
+</div>
+<div>
+<p class="text-body-sm text-on-surface-variant font-medium">Career Paths</p>
+<h4 class="font-headline-md text-headline-md text-primary">50+</h4>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Bento Grid Features Section -->
+<section class="bg-surface-container-low py-24">
+<div class="max-w-7xl mx-auto px-container-margin">
+<div class="text-center mb-16 space-y-md">
+<h2 class="font-display-lg text-display-lg-mobile md:text-headline-md text-primary">Strategic Navigation for Your Career</h2>
+<p class="text-body-lg text-on-surface-variant max-w-2xl mx-auto">PathPilot doesn't just suggest jobs; it architects your professional journey from first skill to dream role.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-lg h-auto md:h-[600px]">
+<div class="premium-card p-xl rounded-2xl flex flex-col justify-between md:row-span-2">
+<div>
+<div class="w-14 h-14 bg-secondary-fixed rounded-xl flex items-center justify-center mb-lg">
+<span class="material-symbols-outlined text-secondary text-3xl">psychology</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-md">Skill Gap Analysis</h3>
+<p class="text-body-md text-on-surface-variant leading-relaxed">Our AI analyzes thousands of real-world job postings to identify exactly which skills you lack for your target role.</p>
+</div>
+<div class="mt-lg border-t border-outline-variant/30 pt-lg">
+<span class="text-secondary font-label-bold flex items-center gap-2">LEARN MORE <span class="material-symbols-outlined text-sm">arrow_forward</span></span>
+</div>
+</div>
+<div class="premium-card p-xl rounded-2xl flex flex-col justify-between md:col-span-2">
+<div class="flex flex-col md:flex-row gap-lg items-center">
+<div class="flex-1">
+<h3 class="font-headline-sm text-headline-sm text-primary mb-md">Automated Roadmaps</h3>
+<p class="text-body-md text-on-surface-variant">Instant, step-by-step guides tailored to your learning pace and prior experience.</p>
+</div>
+<div class="flex-1 w-full bg-surface-container-high rounded-xl p-md h-32 flex items-center justify-center border border-dashed border-outline">
+<p class="text-body-sm text-outline italic">Visualization Loading...</p>
+</div>
+</div>
+</div>
+<div class="premium-card p-xl rounded-2xl flex flex-col justify-between">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-sm">Internship Matching</h3>
+<p class="text-body-sm text-on-surface-variant">Connect directly with firms looking for your exact roadmap progress.</p>
+</div>
+</div>
+<div class="premium-card p-xl rounded-2xl flex flex-col justify-between">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-sm">Live Mentorship</h3>
+<p class="text-body-sm text-on-surface-variant">Human-in-the-loop validation for your AI-generated paths.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials Section -->
+<section class="py-24 max-w-7xl mx-auto px-container-margin">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-md">
+<div class="max-w-xl">
+<h2 class="font-display-lg text-display-lg-mobile md:text-headline-md text-primary">Voices of Success</h2>
+<p class="text-body-lg text-on-surface-variant">Thousands of students have recalibrated their futures using PathPilot AI.</p>
+</div>
+<button class="text-secondary font-label-bold flex items-center gap-2 border-b-2 border-secondary pb-1">View All Stories</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-lg">
+<!-- Testimonial 1 -->
+<div class="premium-card p-lg rounded-2xl relative">
+<div class="absolute -top-4 left-lg">
+<span class="material-symbols-outlined text-secondary-container text-4xl opacity-50" style="font-variation-settings: 'FILL' 1;">format_quote</span>
+</div>
+<p class="text-body-md text-on-surface italic mb-lg pt-4 leading-relaxed">
+                        "The roadmap PathPilot generated for Data Engineering was more accurate than my university advisor's. I landed my dream internship in 3 months."
+                    </p>
+<div class="flex items-center gap-md">
+<img class="w-12 h-12 rounded-full object-cover" data-alt="A professional headshot of a young woman with a warm, confident smile, set against a clean, soft-focus office background. She has a modern, professional look that fits a high-growth tech environment. The lighting is bright and natural, maintaining the minimalist and premium aesthetic of the PathPilot brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBnmGuYpG66S3bGfYNYMkD5GdLav3aLArGTxzVkNhXJ4siWsiqpBGR_SX-GOjTGJ3cpfnyewLknvwvtHfrldsdHkMrozikIiMPHWNSXwkouX6P2rse49r2DtRZWRpbmxju97g6B9kI12qlct8Z_BYi6ID6MblyJu2LO-J1ERC61f6rvWdWH27J7hCvwezXNlIyxsU9foctV1mhFNhdiYZYoPDdQ7EXIJRoCJPyhwVUmRUfWuceiHRCm4orY6I4k-_WBGVBCWp8kBSJm"/>
+<div>
+<h4 class="font-label-bold text-primary">Sarah Chen</h4>
+<p class="text-body-sm text-outline">Data Science Student</p>
+</div>
+</div>
+</div>
+<!-- Testimonial 2 -->
+<div class="premium-card p-lg rounded-2xl relative">
+<div class="absolute -top-4 left-lg">
+<span class="material-symbols-outlined text-secondary-container text-4xl opacity-50" style="font-variation-settings: 'FILL' 1;">format_quote</span>
+</div>
+<p class="text-body-md text-on-surface italic mb-lg pt-4 leading-relaxed">
+                        "I didn't know where to start with Cyber Security. PathPilot's step-by-step skill building made the transition from IT support seamless."
+                    </p>
+<div class="flex items-center gap-md">
+<img class="w-12 h-12 rounded-full object-cover" data-alt="A professional headshot of a smiling young man wearing a smart-casual navy shirt. He looks approachable and ambitious, standing in a brightly lit, modern co-working space. The image follows a high-key lighting style to match the clean and organized feel of a premium educational platform." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxygd8ct-tNlipyntNqd-oQmmjVfuequkHuDrZzDsDfdl9L0-X3ceQOsAhTcMAUrJEQsyFArL6A6TfiYKJnZXd_nkHrHtkrjyKV3OHWwWAmKa1DQjEqPRPfPZXWGo_R--mYAJyFgR1_lm3evbes1bzQbzbTbdtvXWn7zu-MUFP5vc9e8EvGtkvSOUB_-9xMJH9X5CDjOKnQckIlwUSG4rF4eXgOUjwLcJwztVmwfnVpUNnYpQYY-h3mG0_7He0UwPEL1-1J3wNJyZ_"/>
+<div>
+<h4 class="font-label-bold text-primary">Marcus Thompson</h4>
+<p class="text-body-sm text-outline">Cyber Analyst</p>
+</div>
+</div>
+</div>
+<!-- Testimonial 3 -->
+<div class="premium-card p-lg rounded-2xl relative">
+<div class="absolute -top-4 left-lg">
+<span class="material-symbols-outlined text-secondary-container text-4xl opacity-50" style="font-variation-settings: 'FILL' 1;">format_quote</span>
+</div>
+<p class="text-body-md text-on-surface italic mb-lg pt-4 leading-relaxed">
+                        "The internship matching is phenomenal. The companies actually care that I completed specific nodes on my PathPilot roadmap."
+                    </p>
+<div class="flex items-center gap-md">
+<img class="w-12 h-12 rounded-full object-cover" data-alt="A portrait of a professional woman with a friendly, expert expression. She is in a minimalist, modern environment with soft white and gray tones. The visual style is crisp and professional, emphasizing trust and intellectual capability, aligning with PathPilot's mission as an expert career navigator." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLxe2gyyFwXI-gD5n6o1eg9f5I6gxFEt6A8tJ8uuyauPSjq_Y3Pw7H2Y_VEAxa6C5UdjJSDqc1xQbq-rUovy5HQyJCpdifT0fkCACxrucJuzU95F6orq9xx__58LC1upKxnupCrbgCEiHUtrMptghycl9cwxz-CFx9AtNxStOwUOeBR1UkNlErlJLAPG3v3RBqSdBZYqltFhx06NuzWQEl9M048VdxxYwklNrtqNmrnNJQ0KRJTkVjyZ2lHK_5weQol8kb3n2AKCQf"/>
+<div>
+<h4 class="font-label-bold text-primary">Elena Rodriguez</h4>
+<p class="text-body-sm text-outline">Product Design Lead</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="max-w-7xl mx-auto px-container-margin mb-24">
+<div class="bg-primary-container rounded-3xl p-xl md:p-32 text-center relative overflow-hidden">
+<!-- Subtle pattern overlay -->
+<div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: radial-gradient(circle at 2px 2px, #ffffff 1px, transparent 0); background-size: 24px 24px;"></div>
+<div class="relative z-10">
+<h2 class="font-display-lg text-display-lg-mobile md:text-display-lg text-white mb-lg">Ready to Pilot Your Future?</h2>
+<p class="text-on-primary-container font-body-lg text-body-lg max-w-2xl mx-auto mb-xl">
+                        Join 10,000+ students already using AI to stay ahead of the curve. Your career roadmap is waiting.
+                    </p>
+<div class="flex flex-col sm:flex-row justify-center gap-md">
+<button class="bg-white text-primary px-xl py-4 rounded-xl font-headline-sm text-headline-sm hover:bg-surface-variant transition-all active:scale-95 shadow-2xl">Start for Free</button>
+<button class="border border-on-primary-container text-white px-xl py-4 rounded-xl font-headline-sm text-headline-sm hover:bg-white/10 transition-all active:scale-95">Book Demo</button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low py-xl border-t border-outline-variant/30">
+<div class="flex flex-col md:flex-row justify-between items-center px-container-margin gap-lg max-w-7xl mx-auto">
+<div class="flex flex-col gap-sm items-center md:items-start">
+<div class="flex items-center gap-2">
+<img alt="PathPilot Logo" class="w-6 h-6 grayscale opacity-70" src="data:image/png;base64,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"/>
+<span class="font-headline-sm text-headline-sm text-primary">PathPilot</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">© 2024 PathPilot AI. Expertly navigating careers.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-lg">
+<a class="text-on-surface-variant hover:text-secondary font-body-sm text-body-sm transition-colors" href="#">About</a>
+<a class="text-on-surface-variant hover:text-secondary font-body-sm text-body-sm transition-colors" href="#">Privacy</a>
+<a class="text-on-surface-variant hover:text-secondary font-body-sm text-body-sm transition-colors" href="#">Careers</a>
+<a class="text-on-surface-variant hover:text-secondary font-body-sm text-body-sm transition-colors" href="#">Contact</a>
+<a class="text-on-surface-variant hover:text-secondary font-body-sm text-body-sm transition-colors" href="#">LinkedIn</a>
+<a class="text-on-surface-variant hover:text-secondary font-body-sm text-body-sm transition-colors" href="#">Twitter</a>
+</div>
+</div>
+</footer>
+<!-- AI Assistant FAB -->
+<button class="fixed bottom-8 right-8 w-14 h-14 rounded-full bg-gradient-to-br from-secondary-container to-primary-container text-white flex items-center justify-center shadow-2xl hover:scale-110 active:scale-95 transition-all z-[100] group">
+<span class="material-symbols-outlined text-3xl group-hover:rotate-12 transition-transform">smart_toy</span>
+<div class="absolute bottom-full right-0 mb-4 bg-white p-3 rounded-xl shadow-xl border border-outline-variant w-48 opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none">
+<p class="text-xs font-label-bold text-primary">Ask PathPilot Assistant</p>
+</div>
+</button>
+<script>
+        // Simple scroll interaction for Header
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('py-2');
+                header.classList.remove('py-0');
+            } else {
+                header.classList.remove('py-2');
+            }
+        });
+
+        // Testimonial auto-reveal (Intersection Observer)
+        const cards = document.querySelectorAll('.premium-card');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-8');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        cards.forEach(card => {
+            card.classList.add('opacity-0', 'translate-y-8', 'transition-all', 'duration-700');
+            observer.observe(card);
+        });
+    </script>
+</body></html>
